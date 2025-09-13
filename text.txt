@@ -1,0 +1,9 @@
+git init
+git config --global user.name "Jyothika02"
+git config --global user.email "jyothikababy14@gmail.com"
+git config --list     (q)(optional)
+git status (optional)
+git add -A     /    git add image2.jpg index.html
+git commit -m "message"
+git remote add "name" "path"
+git push "name" master
